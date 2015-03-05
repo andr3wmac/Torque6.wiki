@@ -20,11 +20,17 @@ SysGUI can be used from TorqueScript, main engine code, and from Plugins via Plu
 Example
 -------
 
-    Link.SysGUI.beginScrollArea("My first SysGUI Dialog!", 5, 5, 200, 150);
-    Link.SysGUI.separator();
-    Link.SysGUI.label("Hello World!");
-    Link.SysGUI.button("My Button", "", NULL);
-    Link.SysGUI.separator();
-    Link.SysGUI.endScrollArea();
+    SysGUI::beginScrollArea("My first SysGUI Dialog!", 5, 5, 200, 200);
+    SysGUI::separator();
+    SysGUI::label("Hello World!");
+    SysGUI::checkBox("Checked!", true);
+    SysGUI::checkBox("Unchecked!", false);
+    SysGUI::button("Click Me.", "");
+    SysGUI::textInput("Put Text: ", "In Here!");
+    SysGUI::separator();
+    SysGUI::endScrollArea();
+    SysGUI::setEnabled(true);
 
-The above code used in a plugin will create a scrollable GUI area at (5, 5) spanning to (200, 150) that contains, from the top down, a separator, label, button and finally another separator before the bottom.
+The above TorqueScript will produce the following:
+
+![ts-sysgui-example](http://i.imgur.com/LzZ0a5Y.png)
