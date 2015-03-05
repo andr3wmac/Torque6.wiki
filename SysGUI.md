@@ -15,10 +15,10 @@ Elements
 Usage
 -----
 
-SysGUI can be used from TorqueScript, main engine code, and from Plugins via PluginLink.SysGUI. Elements are created sequentially from to bottom so if you call checkBox followed by slider the checkBox display above the slider. Each element returns an ID number so it can be deleted or changed. SysGUI also has seek and clearSeek commands in case you need to add an element before/after an existing element.
+SysGUI can be used from TorqueScript, main engine code, and from Plugins via PluginLink.SysGUI. Elements are created sequentially from to bottom so if you call checkBox followed by slider the checkBox display above the slider. Each element returns an ID number so it can be deleted or changed. SysGUI also has seek and clearSeek commands in case you need to add an element before/after an existing element. You need to only create elements once, they do not need to be called per-frame.
 
-Example
--------
+TorqueScript Example
+--------------------
 
     SysGUI::beginScrollArea("My first SysGUI Dialog!", 5, 5, 200, 200);
     SysGUI::separator();
@@ -31,6 +31,6 @@ Example
     SysGUI::endScrollArea();
     SysGUI::setEnabled(true);
 
-The above TorqueScript will produce the following:
+Result:
 
 ![ts-sysgui-example](http://i.imgur.com/LzZ0a5Y.png)
